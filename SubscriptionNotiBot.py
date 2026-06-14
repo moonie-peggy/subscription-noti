@@ -91,6 +91,7 @@ def build_report(items: list) -> str:
 
     if not items:
         lines.append("오늘은 조건에 맞는 청약 단지가 없습니다.")
+        lines.append("💡 전략: 결혼 전 단독으로 생애최초 특공 + 일반공급 동시 신청")
         return "\n".join(lines)
 
     lines.append("🔥 *서울 민영 아파트 청약 단지*\n")
@@ -114,10 +115,8 @@ def build_report(items: list) -> str:
             lines.append(f"  • 상세: {url}")
         lines.append("")
 
-    lines.append(f"📌 총 {len(items)}개 단지\n")
-    lines.append("💡 *나의 청약 전략*")
-    lines.append("  ① 생애최초 특공 — 결혼 전 단독 신청 (입주 전 혼인신고 X)")
-    lines.append("  ② 일반공급 — 위 단지 동시 신청 가능")
+    lines.append(f"📌 총 {len(items)}개 단지")
+    lines.append("💡 전략: 결혼 전 단독으로 생애최초 특공 + 일반공급 동시 신청")
     return "\n".join(lines)
 
 
